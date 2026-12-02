@@ -4,7 +4,7 @@
 
 **UPTD Puskesmas Tersono**
 
-\<p align="center">   \<img src="assets/logo-simbok.png" alt="Logo SIMBOK" width="220"> \</p>
+\<p align="center">   \<img src="assets/logo_SIMBOK_transparan.png" alt="Logo SIMBOK" width="220"> \</p>
 
 \<p align="center">   Sistem informasi untuk mendukung pengelolaan, monitoring, dan administrasi Bantuan Operasional Kesehatan (BOK) di UPTD Puskesmas Tersono. \</p>
 
